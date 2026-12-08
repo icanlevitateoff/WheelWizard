@@ -30,7 +30,7 @@ In order to play, a Mario Kart Wii game backup, dumped by you, is required. Acce
 
 | Retro Rewind in Dolphin | Wiicompiled (with or without Retro Rewind) |
 |-------------------------|--------------------------------------------|
-| Any region              | PAL only                                   |
+| PAL, NTSC-U, NTSC-J     | PAL, NTSC-U, NTSC-J                        |
 
 
 ## Free and Open Source
